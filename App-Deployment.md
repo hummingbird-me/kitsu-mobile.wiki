@@ -6,26 +6,21 @@ The way deployment is set up is very simple.
 ***
 
 ### Changes in `Develop` branch.
-**All changes to the app must first occur in the `develop` branch**, by default this is also where all the PRs are merged into. Once a change occurs in `develop`, Travis is triggered and it will do the following: 
-* Update `versionCode(android)` and `buildNumber(iOS)` to match the travis build number.
-* Commit those back into the repository.
-* Build `alpha` versions and submit.
+**All changes to the app must first occur in the `develop` branch**, by default this is also where all the PRs are merged into. Once a change occurs in `develop`, Travis is triggered and it will Build `alpha` versions and submit.
 
 **NOTE:** Since iOS doesn't really have an alpha track, the build is submitted to TestFlight. This is fine as we can still control who gets the builds in TestFlight unlike with Google Play where anyone who signed up for the alpha will automatically get the update (we can't force users out of alpha/beta phases, where as on iOS we can).
 
 ***
 
 ### Changes in `Release` branch.
-The `release` branch is the second step in the deployment process. **The only way this branch should change is by merging the `develop` branch into it**. Travis will do the following on this branch:
-* Build `beta` versions and submit.
+The `release` branch is the second step in the deployment process. **The only way this branch should change is by merging the `develop` branch into it**. Travis will build `beta` versions and submit.
 
 **NOTE:** Beta will have to be submitted manually for iOS at the moment.
 
 ***
 
 ### Changes in `Master` branch
-This is the final step in the process. Any changes here **WILL** be pushed to the store as a **Release**, so be very careful. **The only way this branch should change is by merging the `release` branch into it**. Travis will do the following on this branch:
-* Build final versions and submit.
+This is the final step in the process. Any changes here **WILL** be pushed to the store as a **Release**, so be very careful. **The only way this branch should change is by merging the `release` branch into it**. Travis will build final versions and submit.
 
 **NOTE:** There are a few extra steps that need to be done, which are listed below, to ensure that the app is released properly. Any kind of change (hot fixes, release) should follow those steps.
 
