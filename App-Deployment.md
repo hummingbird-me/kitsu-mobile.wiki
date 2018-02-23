@@ -58,9 +58,10 @@ There are 2 ways to change version in iOS, pick the one that you prefer.
 
 ## After merging into `master`
 Once all the changes have been merged into master the following has to be done:
-* Create a new GitHub release with the tag that is incremented from previous version.
-  * In the notes include what iOS and Android version was released as well as the release notes.
 * Go to iTunes Connect and create a new version release, set the meta data and submit for review.
 * Go to Google play console and click on the app.
   * Follow https://support.google.com/googleplay/android-developer/answer/7159011 from Step 3 onwards.
   * Make sure the **Prerequisite** section is done.
+## After update has been released publicly
+* Create a new GitHub release with the tag that is incremented from previous version.
+  * In the notes include what iOS and Android version was released as well as the release notes.
