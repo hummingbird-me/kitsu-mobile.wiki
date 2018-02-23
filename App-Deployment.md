@@ -3,6 +3,8 @@ This page of the Wiki describes how deployment works and the steps required to d
 ## How deployment works
 The way deployment is set up is very simple. 
 
+**Note:** When you push changes into `develop` or `master`, Travis will automatically set the `versionCode` or `buildNumber` to be that of the travis build. This ensures that the build numbers always increase.
+
 ***
 
 ### Changes in `Develop` branch.
