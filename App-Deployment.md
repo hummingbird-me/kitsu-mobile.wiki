@@ -61,3 +61,11 @@ There are 2 ways to change version in iOS, pick the one that you prefer.
 <key>CFBundleShortVersionString</key>
 <string>**Version String Here**</string>
 ```
+
+## After merging into `master`
+Once all the changes have been merged into master the following has to be done:
+* Create a new GitHub release with the tag that is incremented from previous version.
+  * In the notes include what iOS and Android version was released as well as the release notes.
+* Go to iTunes Connect and create a new version release, set the meta data and submit for review.
+* Go to Google play console and click on the app.
+  * Go to `Store presence > Pricing and Distribution` and release accordingly.
