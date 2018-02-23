@@ -46,7 +46,7 @@ There are 2 ways to change version in iOS, pick the one that you prefer.
 3. Click the `general` tab.
 4. Change the version listed under `Version`.
 
-### Way 2: Direct pList editing
+### Way 2: Direct plist editing
 1. Go to `ios/kitsu_mobile`.
 2. Open `Info.plist`.
 3. Find `CFBundleShortVersionString`.
