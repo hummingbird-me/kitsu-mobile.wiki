@@ -32,11 +32,17 @@ This is the final step in the process. Any changes here **WILL** be pushed to th
 
 ## Things to do before releasing
 There is only 1 thing that needs to be changed before we can merge everything into `master` for release, The app version.
-The app version is the string that will be displayed when users visit the store. Once everything has been changed/tested, you can decide on what the next version will be (i.e 1.0 -> 1.1 or 1.0 -> 1.0.1). After changing the version, you should make a PR into the `develop` branch and follow the deployment process above to get the changes in.
+The app version is the string that will be displayed when users visit the store. Once everything has been changed/tested, you can decide on what the next version will be (i.e 1.0 -> 1.1 or 1.0 -> 1.0.1).
+
+After changing the version, you should make a PR into the `develop` branch and follow the deployment process above to get the changes in.
+
+***
 
 ### How to change version on Android
 1. Open `android/app/build.gradle`.
 2. Replace `versionName` with the new code. **DO NOT** touch `versionCode`.
+
+***
 
 ### How to change version on iOS.
 There are 2 ways to change version in iOS, pick the one that you prefer.
