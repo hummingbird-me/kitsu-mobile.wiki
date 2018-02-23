@@ -19,8 +19,7 @@ The way deployment is set up is very simple.
 The `release` branch is the second step in the deployment process. **The only way this branch should change is by merging the `develop` branch into it**. Travis will do the following on this branch:
 * Build `beta` versions and submit.
 
-**NOTE:** This branch will **NOT** update the `versionCode` and `buildNumber` automatically so if you directly make some changes on this branch without going through `develop` then there might be issues with the distribution of the beta builds. Both platforms require the `versionCode` and `buildNumber` to be greater than the previous build.
-
+**NOTE:** Beta will have to be submitted manually for iOS at the moment.
 
 ***
 
