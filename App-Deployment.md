@@ -1,5 +1,3 @@
-# App Deployment
-
 This page of the Wiki describes how deployment works and the steps required to deploy the app.
 
 ## How deployment works
