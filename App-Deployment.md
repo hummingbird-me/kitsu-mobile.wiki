@@ -68,5 +68,5 @@ Once all the changes have been merged into master the following has to be done:
   * In the notes include what iOS and Android version was released as well as the release notes.
 * Go to iTunes Connect and create a new version release, set the meta data and submit for review.
 * Go to Google play console and click on the app.
-  * Follow `https://support.google.com/googleplay/android-developer/answer/7159011` from Step 3 onwards.
+  * Follow https://support.google.com/googleplay/android-developer/answer/7159011 from Step 3 onwards.
   * Make sure the **Prerequisite** section is done.
