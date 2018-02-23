@@ -58,5 +58,6 @@ Once all the changes have been merged into master the following has to be done:
   * Follow https://support.google.com/googleplay/android-developer/answer/7159011 from Step 3 onwards.
   * Make sure the **Prerequisite** section is done.
 ## After update has been released publicly
-* Create a new GitHub release with the tag that is incremented from previous version.
-  * In the notes include what iOS and Android version was released as well as the release notes.
+* Create a new GitHub release with the tag that is the version that was released.
+  * If different versions were released on iOS and Android then write that in the notes.
+  * In the notes add the list of changes if possible.
