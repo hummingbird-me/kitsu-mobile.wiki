@@ -55,8 +55,9 @@ There are 2 ways to change version in iOS, pick the one that you prefer.
 Once all the changes have been merged into master the following has to be done:
 * Go to iTunes Connect and create a new version release, set the meta data and submit for review.
 * Go to Google play console and click on the app.
-  * Follow https://support.google.com/googleplay/android-developer/answer/7159011 from Step 3 onwards.
-  * Make sure the **Prerequisite** section is done.
+  * Go to `Release Management` > `App Releases`.
+  * Under the `Alpha` heading, make sure the build matches the travis build for master branch. If it does then promote that build to production and follow the prompts.
+
 ## After update has been released publicly
 * Create a new GitHub release with the tag that is the version that was released.
   * If different versions were released on iOS and Android then write that in the notes.
