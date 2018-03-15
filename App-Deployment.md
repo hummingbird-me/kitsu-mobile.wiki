@@ -12,6 +12,8 @@ The way deployment is set up is very simple.
 
 **NOTE:** Alpha builds are basically builds which get sent out to a closed group of people. If you want to submit to a larger group of people then you need to make a Beta release. Beta releases will have to be submitted manually for both platforms and that can be done in TestFlight or Google Play console.
 
+**NOTE2:** If a iOS build has the same version string or lower as the one in the store then it will be denied when uploading to iTunes connect. To get past this you have to change the version string to something higher.
+
 ***
 
 ### Changes in `Master` branch
