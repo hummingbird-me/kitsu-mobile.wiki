@@ -56,7 +56,7 @@ Once all the changes have been merged into master the following has to be done:
 * Go to iTunes Connect and create a new version release, set the meta data and submit for review.
 * Go to Google play console and click on the app.
   * Go to `Release Management` > `App Releases`.
-  * Under the `Alpha` heading, make sure the build matches the travis build for master branch. If it does then promote that build to production and follow the prompts.
+  * Under the `Alpha` heading, make sure the build matches the travis build for master branch. If it does then go to `Manage Alpha`, promote that build to production and follow the prompts.
 
 ## After update has been released publicly
 * Create a new GitHub release with the tag that is the version that was released.
