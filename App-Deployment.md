@@ -53,6 +53,14 @@ There are 2 ways to change version in iOS, pick the one that you prefer.
 <string>**Version String Here**</string>
 ```
 
+***
+
+### Update versioning in source files
+We need to update the version in some source files as well. These are not necessary but it's good practice so that the versions match up. These version number is what gets sent in a request under the `UserAgent` header, so for making debugging api calls easier, this should be updated.
+
+1. Edit `version` in `src/config/env.js`
+2. Edit `version` in `package.json`
+
 ## After merging into `master`
 Once all the changes have been merged into master the following has to be done:
 * Go to iTunes Connect and create a new version release, set the meta data and submit for review.
